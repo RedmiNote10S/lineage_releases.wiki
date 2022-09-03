@@ -2,4 +2,4 @@
 
 ## Guides
 
-- [Installation (Soon)](#Nothing)
+- [Installation (Soon)](https://github.com/RedmiNote10S/lineage_releases/wiki/Installation)
