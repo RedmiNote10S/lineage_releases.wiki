@@ -55,6 +55,8 @@ If you are coming from MIUI 13, flashing the whole fastboot ROM is recommended t
 
 * When flashing is finished, go to return to Lineage Recovery main screen then press "Factory Reset > Format Data"
 
+* If you want to flash Gapps, download [this gapps package (MindTheGapps)](https://androidfilehost.com/?fid=17825722713688288529) and sideload them **BEFORE BOOTING LINEAGE FOR THE FIRST TIME**
+
 * Reboot to system using "Reboot system"
 * Enjoy
 
