@@ -1,7 +1,7 @@
 ## Requirements
 
 - A brain
-- A computer and an USB-C cable
+- A computer and an USB-C cable (Official cable is recommended)
 - A Redmi Note 10S (rosemary/secret/maltose) with **an unlocked bootloader**
 - Firmware required by your rom (#Firmware)
 
