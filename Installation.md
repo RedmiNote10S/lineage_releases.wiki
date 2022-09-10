@@ -1,7 +1,7 @@
 ## Requirements
 
 - A brain
-- A computer and an USB-C cable (Official cable is recommended)
+- A computer and a USB-C cable (Official cable is recommended)
 - A Redmi Note 10S (rosemary/secret/maltose) with **an unlocked bootloader**
 - Firmware required by your rom (#Firmware)
 
@@ -16,7 +16,7 @@
 
 Depending on the ROM version you're installing, you need to use a specific MIUI version (for exemple 12.5 for Lineage 18.1 (Android 11), etc). If it isn't installed follow [this guide (Soon)](#Soon) and use the recommended fastboot ROM present in the table below
 
-| Lineage Version | MIUI Version | Recommended MIUI version    | Recommended fastboot ROM | Frimware ZIP |
+| Lineage Version | MIUI Version | Recommended MIUI version    | Recommended fastboot ROM | Firmware ZIP |
 |-----------------|--------------|-----------------------------|--------------------------|---------------|
 | 18.1 (Android R)| 12.5.* (R)   | 12.5.16.0 Global (RKLMIXM)  | [Link (Xiaomi)](https://bigota.d.miui.com/V12.5.16.0.RKLMIXM/rosemary_global_images_V12.5.16.0.RKLMIXM_20220329.0000.00_11.0_global_47f3bf7fd6.tgz) (MD5: 47f3bf7fd6d28658e778e4060e3ab027)| [XiaomiFirmwareUpdater](https://xiaomifirmwareupdater.com/firmware/rosemary/stable/V12.5.16.0.RKLMIXM/) |
 
